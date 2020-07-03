@@ -1,4 +1,8 @@
-Core Library
-* [Attribute](attribute)
+## Core Library
+- [Dictionary](dictionary)
+- [Attribute](attribute)
+- [Packet](packet)
 
-Sending/Receiving
+## Sending/Receiving
+- [Client](client)
+- [Server](server)
