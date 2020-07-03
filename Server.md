@@ -1,0 +1,5 @@
+  - `RadiusServer` sets up netty listeners and sockets.
+  - Packets should go through `ServerPacketCodec` first to verify shared secrets and convert between Datagram and `RequestCtx` (a wrapper around `RadiusPacket`), and `ResponseCtx` for responses.
+    - `BasicCachingHandler` should be used before the actual handler if required. It provides hooks to override for hit/miss events.
+    - `RequestHandler` handles `RequestCtx`, but only accepts specific subtypes of `RadiusRequest`.
+    - `ProxyHandler` handles incoming requests and proxies the request using an instance of RadiusClient.
