@@ -1,10 +1,10 @@
 # Documentation
 
-## Core Library
+## [Core Library](core-library)
 - [Dictionary](dictionary)
 - [Attribute](attribute)
 - [Packet](packet)
 
-## [IO Library](iolibrary)
+## [IO Library](io-library)
 - [Client](client)
 - [Server](server)
