@@ -1,5 +1,3 @@
-# Documentation
-
 ## [DevOps](devops)
 
 ## [Core Library](core-library)
