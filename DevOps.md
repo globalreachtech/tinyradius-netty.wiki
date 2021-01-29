@@ -1,4 +1,4 @@
-# Deployment
+# Publishing
 
 ## Prerequisites
 - Bintray Account
